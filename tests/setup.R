@@ -4,7 +4,7 @@
 library(SAScii)
 
 sas_url <-
-	"https://www.cdc.gov/yrbs/files/2023/2023XXH_SAS_Input_Program.sas"
+	"https://www.cdc.gov/yrbs/files/2023/2023XXH-SAS-Input-Program.sas"
 
 sas_text <- tolower( readLines( sas_url ) )
 
