@@ -148,7 +148,6 @@ glm_result <-
 	)
 
 summary( glm_result )
-
 unwtd_count_result <-
 	unwtd.count( ~ did_not_always_wear_seat_belt , yrbss_design )
 
